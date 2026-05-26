@@ -1,0 +1,284 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DetectiveBoard — Organize your investigation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="css2?family=Caveat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/css/style.css">
+    
+<link rel="stylesheet" href="static/css/home.css">
+
+</head>
+<body class="home-page">
+    
+<!-- Header -->
+<header id="auth-header">
+    <a id="auth-logo" href="index.html">&#128269; DetectiveBoard</a>
+    <div id="auth-controls">
+        <div id="auth-logged-out" style="display:flex;">
+            <button class="auth-btn" onclick="openRegisterModal()">Зарегистрироваться</button>
+            <button class="auth-btn auth-btn-primary" onclick="openLoginModal()">Авторизоваться</button>
+        </div>
+    </div>
+</header>
+
+<!-- Hero -->
+<section id="hero">
+    <div id="hero-overlay">
+        <div id="hero-content">
+            <p id="hero-eyebrow">&#128100; Дело №001</p>
+            <h1 id="hero-title">Организуйте<br>своё расследование</h1>
+            <p id="hero-subtitle">
+                Пробковая доска в детективном стиле для подозреваемых, улик и связей.<br>
+                Прикрепите карточки. Проведите красную нить. Разгадайте тайну.
+            </p>
+            <div id="hero-actions">
+                <button class="hero-btn hero-btn-primary" onclick="openRegisterModal()">Начните расследование</button>
+                <button class="hero-btn hero-btn-ghost" onclick="openLoginModal()">Авторизоваться</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features -->
+<section id="features">
+    <div class="home-container">
+        <p class="section-eyebrow">Материалы с доказательствами</p>
+        <h2 class="section-heading">Всё, что вам нужно, чтобы раскрыть дело.</h2>
+        <div id="features-grid">
+
+            <article class="feature-card">
+                <div class="feature-img-wrap">
+                    <span class="feature-pin"></span>
+                    <img src="assets/homepage/board.jpg" alt="Cork board overview with cards and connections" class="feature-img">
+                </div>
+                <div class="feature-text">
+                    <h3 class="feature-title">&#128204; Корк Борд</h3>
+                    <p class="feature-desc">Ваша бесконечная поверхность для исследований. 
+                        Перетаскивайте карточки куда угодно, увеличивайте масштаб для детализации, свободно перемещайте. Красная нить провисает под действием силы тяжести — совсем как в реальности.</p>
+                </div>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-img-wrap">
+                    <span class="feature-pin"></span>
+                    <img src="assets/homepage/new-card.jpg" alt="Creating a new evidence card" class="feature-img">
+                </div>
+                <div class="feature-text">
+                    <h3 class="feature-title">&#128247; Карты подозреваемых</h3>
+                    <p class="feature-desc">Для каждого подозреваемого, улики или зацепки нужна отдельная карточка. 
+                        Добавьте заголовок, примечания и фотографию. Соедините две карточки красной нитью, чтобы обозначить их взаимосвязь.</p>
+                </div>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-img-wrap">
+                    <span class="feature-pin"></span>
+                    <img src="assets/homepage/edit-card.jpg" alt="Editing card evidence details" class="feature-img">
+                </div>
+                <div class="feature-text">
+                    <h3 class="feature-title">&#128203; Подробности доказательств</h3>
+                    <p class="feature-desc">Дважды щелкните любую карточку, чтобы открыть панель с доказательствами. 
+                        Редактируйте заголовок, описание, изображение и положение булавки. Используйте стикеры для быстрых заметок.</p>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- How it works -->
+<section id="howto">
+    <div class="home-container">
+        <p class="section-eyebrow">Полевое руководство</p>
+        <h2 class="section-heading">Как это работает</h2>
+        <ol id="steps-list">
+            <li class="step-item">
+                <span class="step-num">01</span>
+                <h3 class="step-title">Зарегистрироваться</h3>
+                <p class="step-desc">Создайте свою учетную запись за считанные секунды. Абсолютно бесплатно, без отслеживания.</p>
+            </li>
+            <li class="step-sep" aria-hidden="true">&#8594;</li>
+            <li class="step-item">
+                <span class="step-num">02</span>
+                <h3 class="step-title">Откройте доску</h3>
+                <p class="step-desc">Создайте новую доску объявлений или загрузите сохраненное расследование из бокового меню.</p>
+            </li>
+            <li class="step-sep" aria-hidden="true">&#8594;</li>
+            <li class="step-item">
+                <span class="step-num">03</span>
+                <h3 class="step-title">Прикрепите свои доказательства</h3>
+                <p class="step-desc">Добавьте карточки и стикеры, а затем перетащите их по пробковой поверхности для организации.</p>
+            </li>
+            <li class="step-sep" aria-hidden="true">&#8594;</li>
+            <li class="step-item">
+                <span class="step-num">04</span>
+                <h3 class="step-title">Соедините точки</h3>
+                <p class="step-desc">Выберите две карточки и нарисуйте соединение красной нитью, чтобы визуализировать взаимосвязи.</p>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<!-- CTA -->
+<section id="cta-section">
+    <div id="cta-overlay">
+        <div id="cta-content">
+            <p class="cta-stamp">КОНФИДЕНЦИАЛЬНО</p>
+            <h2 id="cta-title">Готовы начать расследование?</h2>
+            <p id="cta-subtitle">До создания вашей первой доски для расследования остался всего один клик.</p>
+            <button class="hero-btn hero-btn-primary" onclick="openRegisterModal()">Зарегистрируйтесь — это бесплатно!</button>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer id="home-footer">
+    <span>&#128269; DetectiveBoard</span>
+    <span>Made with 🔍</span>
+    <span>Бесплатно &amp; и без отслеживания</span>
+</footer>
+
+<!-- MODALS -->
+<!-- Login modal -->
+<div id="login-modal-overlay">
+    <div id="login-modal">
+        <h2>Авторизоваться</h2>
+        <form id="login-form">
+            <div class="form-group">
+                <label for="login-username">Имя пользователя</label>
+                <input type="text" id="login-username" name="username" required autocomplete="username">
+            </div>
+            <div class="form-group">
+                <label for="login-password">Пароль</label>
+                <input type="password" id="login-password" name="password" required autocomplete="current-password">
+            </div>
+            <p id="login-error" class="auth-error"></p>
+            <div class="modal-actions">
+                <button type="button" class="btn-secondary" onclick="closeLoginModal()">Отмена</button>
+                <button type="submit" class="btn-primary">Авторизоваться</button>
+            </div>
+        </form>
+        <p class="auth-switch">У вас нет аккаунта? <a href="#" onclick="closeLoginModal(); openRegisterModal(); return false;">Зарегистрируйтесь</a></p>
+    </div>
+</div>
+<!-- Register modal -->
+<div id="register-modal-overlay">
+    <div id="register-modal">
+        <h2>Зарегистрироваться</h2>
+        <form id="register-form">
+            <div class="form-group">
+                <label for="register-username">Имя пользователя</label>
+                <input type="text" id="register-username" name="username" required autocomplete="username">
+            </div>
+            <div class="form-group">
+                <label for="register-password">Пароль <span class="hint">(минимум 8 символов)</span></label>
+                <input type="password" id="register-password" name="password" required minlength="8" autocomplete="new-password">
+            </div>
+            <p id="register-error" class="auth-error"></p>
+            <div class="modal-actions">
+                <button type="button" class="btn-secondary" onclick="closeRegisterModal()">Отмена</button>
+                <button type="submit" class="btn-primary">Зарегистрироваться</button>
+            </div>
+        </form>
+        <p class="auth-switch">У вас уже есть аккаунт? <a href="#" onclick="closeRegisterModal(); openLoginModal(); return false;">Авторизоваться</a></p>
+    </div>
+</div>
+
+
+    
+<script src="static/js/home.js"></script>
+
+<script defer src="beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"5eb91c3e016b4c3baccbf57a20e88511","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+<!-- Firebase SDK -->
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+  import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
+
+  // ВАШИ РЕАЛЬНЫЕ ДАННЫЕ ИЗ FIREBASE CONSOLE:
+  const firebaseConfig = {
+    apiKey: "AIzaSyCPFC1HEtAXblZ1RxUg0BGp6x8X2LsuIuw",        // ← замените
+    authDomain: "detectiveboard-d45f3.firebaseapp.com",
+    projectId: "detectiveboard-d45f3",
+    storageBucket: "detectiveboard-d45f3.firebasestorage.app",
+    messagingSenderId: "925906572020",
+    appId: "1:925906572020:web:3d95e33b6de0f36ba984a1"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+
+  // Переопределяем функции login/register для home.js
+  window.originalHandleLogin = window.handleLogin;
+  window.originalHandleRegister = window.handleRegister;
+
+  window.handleLogin = async (e) => {
+    e.preventDefault();
+    const username = document.getElementById('login-username').value.trim();
+    const password = document.getElementById('login-password').value;
+    const errorEl = document.getElementById('login-error');
+    errorEl.textContent = '';
+
+    try {
+      const email = `${username}@detectiveboard.local`;
+      const userCredential = await signInWithEmailAndPassword(auth, email, password);
+      const token = await userCredential.user.getIdToken();
+      localStorage.setItem('db_token', token);
+      localStorage.setItem('db_username', username);
+      // Перенаправляем на страницу досок
+      window.location.href = 'board.html';
+    } catch (error) {
+      errorEl.textContent = 'Invalid username or password';
+    }
+  };
+
+  window.handleRegister = async (e) => {
+    e.preventDefault();
+    const username = document.getElementById('register-username').value.trim();
+    const password = document.getElementById('register-password').value;
+    const errorEl = document.getElementById('register-error');
+    errorEl.textContent = '';
+
+    try {
+      const email = `${username}@detectiveboard.local`;
+      const userCredential = await createUserWithEmailAndPassword(auth, email, password);
+      const token = await userCredential.user.getIdToken();
+      localStorage.setItem('db_token', token);
+      localStorage.setItem('db_username', username);
+      // Перенаправляем на страницу досок
+      window.location.href = 'board.html';
+    } catch (error) {
+      if (error.code === 'auth/email-already-in-use') {
+        errorEl.textContent = 'Username already exists';
+      } else if (error.code === 'auth/weak-password') {
+        errorEl.textContent = 'Password should be at least 6 characters';
+      } else {
+        errorEl.textContent = error.message;
+      }
+    }
+  };
+
+  // Убираем старые обработчики и вешаем новые
+  document.addEventListener('DOMContentLoaded', () => {
+    const loginForm = document.getElementById('login-form');
+    const registerForm = document.getElementById('register-form');
+    
+    if (loginForm) {
+      // Удаляем старый обработчик
+      loginForm.removeEventListener('submit', window.originalHandleLogin);
+      loginForm.addEventListener('submit', window.handleLogin);
+    }
+    
+    if (registerForm) {
+      registerForm.removeEventListener('submit', window.originalHandleRegister);
+      registerForm.addEventListener('submit', window.handleRegister);
+    }
+  });
+</script>
+
+</body>
+</html>
